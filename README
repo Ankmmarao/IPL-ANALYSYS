@@ -1,0 +1,123 @@
+IPL Score Prediction App with Advanced Analytics
+Overview
+
+The IPL Score Prediction App is an interactive web application built with Streamlit for analyzing IPL cricket data and predicting total match scores using a machine learning model. It allows users to upload their IPL dataset, explore advanced statistics, visualize team and player performances, and make real-time score predictions based on match conditions.
+
+Features
+1. Dataset Overview
+
+Upload any IPL CSV dataset.
+
+Displays total records, matches, unique teams, and unique players.
+
+Shows sample data for quick inspection.
+
+2. Advanced Statistics & Analysis
+
+Basic Statistics: Average scores, highest totals, wickets per match, total balls tracked.
+
+Team Performance: Average scores per match, total matches played by each team.
+
+Venue Analysis: Matches played per venue, average score by venue.
+
+Player Statistics: Top 10 batsmen (highest individual scores) and top 10 bowlers (most wickets).
+
+Run Rate Analysis: Distribution of final run rates across matches.
+
+Wicket Analysis: Distribution of wickets lost per match and optionally wickets in last 5 overs.
+
+Temporal Analysis: Matches played over time (if dataset contains date column).
+
+3. Machine Learning Model
+
+Trains a neural network model using TensorFlow/Keras.
+
+Predicts total runs based on match conditions: venue, teams, overs, wickets, striker, and bowler.
+
+Uses Huber Loss for robust regression.
+
+Shows model performance metrics: MAE, MSE, RMSE.
+
+Displays training and validation loss curves.
+
+4. Interactive Prediction
+
+Users can select venue, batting team, bowling team, striker, bowler, overs, runs, wickets, and striker on strike.
+
+Predicts total score in real-time.
+
+Provides current and required run rate for context.
+
+Required Libraries
+pip install streamlit pandas numpy matplotlib seaborn scikit-learn tensorflow keras
+
+How to Run
+
+Clone the repository or download the script.
+
+Make sure you have the required libraries installed.
+
+Save your IPL dataset as a CSV file.
+
+Run the Streamlit app:
+
+streamlit run ipl_advanced_app.py
+
+
+Upload your IPL dataset in the app to start exploring and predicting scores.
+
+Dataset Requirements
+
+CSV file with at least the following columns:
+
+Column Name	Description
+mid	Match ID
+date	Match Date (optional)
+venue	Venue of the match
+bat_team	Batting team
+bowl_team	Bowling team
+batsman	Striker batsman
+bowler	Bowler
+runs	Runs scored per ball/over
+wickets	Wickets fallen
+overs	Overs completed
+striker	Striker indicator (0 or 1)
+total	Total score of the innings
+wickets_last_5	Optional: Wickets in last 5 overs
+Screenshots
+
+Dataset Overview
+
+Team and Venue Analysis
+
+Top Players
+
+Run Rate and Wickets Distribution
+
+ML Model Performance
+
+Interactive Prediction
+
+(Screenshots can be added after running the app)
+
+Notes
+
+Make sure the dataset columns match the expected names for the app to work correctly.
+
+The app automatically handles categorical encoding using LabelEncoder.
+
+The neural network is trained dynamically on the uploaded dataset.
+
+For large datasets, training may take a few minutes.
+
+Author
+
+Your Name
+
+Built with ❤️ using Python & Streamlit
+
+Advanced IPL analytics and ML-based score prediction.
+
+License
+
+This project is open source and free to use for educational and research purposes.
